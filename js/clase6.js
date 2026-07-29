@@ -22,10 +22,16 @@ function loadH5PContent(tab) {
   if (!container.classList.contains("h5p-loaded")) {
     new H5P(container, {
       h5pJsonPath: `resources/h5p/clase6/clase6.${index}`,
-      frameJs: "/dist/frame.bundle.js",
-      frameCss: "/dist/styles/h5p.css",
-    }).then(() => {
-      container.classList.add("h5p-loaded"); // Mark it as loaded
-    });
+      frameJs: "dist/frame.bundle.js",
+      frameCss: "dist/styles/h5p.css",
+    })
+      .then(() => {
+        container.classList.add("h5p-loaded"); // Marcado como cargado
+      })
+      .catch((err) => {
+        console.error("No se pudo cargar el contenido H5P:", err);
+        container.innerHTML =
+          '<p style="padding:1rem;color:#b00020;">No se pudo cargar el contenido interactivo. Recarga la página.</p>';
+      });
   }
 }
