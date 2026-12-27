@@ -11,6 +11,7 @@
 
     new H5P(contenedor, {
       h5pJsonPath: `resources/h5p/clase${clase}/clase${clase}.${video}`,
+      librariesPath: "resources/h5p/librerias",
       frameJs: "dist/frame.bundle.js",
       frameCss: "dist/styles/h5p.css",
     })

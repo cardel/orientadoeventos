@@ -20,6 +20,10 @@ Las páginas HTML de la raíz se generan. El contenido está en estos archivos:
 | Programa académico en PDF | `documentos/programa-academico.pdf` |
 | Preguntas de un video | `resources/h5p/claseN/claseN.M/content/content.json` |
 
+Las actividades comparten las librerías de `resources/h5p/librerias/`. Al agregar
+una actividad nueva se copian solo su `h5p.json` y su carpeta `content/`, y a
+`librerias/` va únicamente la librería que falte.
+
 Después de editar los datos o las plantillas:
 
 ```bash
