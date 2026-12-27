@@ -1,13 +1,17 @@
 {
-  "title": "Image Choice",
-  "description": "Create an Image Choice",
+  "title": "Multimedia Choice",
+  "description": "Create a Multimedia Choice",
   "majorVersion": 0,
   "minorVersion": 3,
-  "patchVersion": 10,
+  "patchVersion": 44,
   "runnable": 1,
-  "author": "Joubel AS",
+  "author": "H5P Group AS",
   "license": "MIT",
   "machineName": "H5P.MultiMediaChoice",
+  "coreApi": {
+    "majorVersion": 1,
+    "minorVersion": 27
+  },
   "embedTypes": [
     "iframe"
   ],

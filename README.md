@@ -24,6 +24,11 @@ Las actividades comparten las librerías de `resources/h5p/librerias/`. Al agreg
 una actividad nueva se copian solo su `h5p.json` y su carpeta `content/`, y a
 `librerias/` va únicamente la librería que falte.
 
+Versiones en uso: h5p-standalone 3.8.2, H5P.InteractiveVideo 1.27.9 y
+H5P.Video 1.6.81. Esta última viene de la rama `release` de `h5p/h5p-video`,
+porque la 1.6.66 que trae el paquete descargable deja en negro los videos de
+YouTube.
+
 Después de editar los datos o las plantillas:
 
 ```bash

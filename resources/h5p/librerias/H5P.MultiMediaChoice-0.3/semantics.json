@@ -75,10 +75,27 @@
           "type": "library",
           "label": "Media",
           "optional": false,
-          "description": "<h3> Image to display as the choice. The alternative text is used by the report.</h3>",
+          "description": "Media to display as a choice.",
           "options": [
-            "H5P.Image 1.1"
+            "H5P.Image 1.1",
+            "H5P.Video 1.6",
+            "H5P.Audio 1.5"
           ]
+        },
+        {
+          "name": "poster",
+          "type": "image",
+          "label": "Poster image",
+          "importance": "low",
+          "widget": "showWhen",
+          "showWhen": {
+            "rules": [
+              {
+                "field": "media",
+                "equals": "H5P.Audio 1.5"
+              }
+            ]
+          }
         },
         {
           "name": "correct",
@@ -159,7 +176,7 @@
         "label": "Enable \"Retry\" button",
         "type": "boolean",
         "importance": "low",
-        "default": "true",
+        "default": true,
         "optional": true
       },
       {
@@ -167,8 +184,8 @@
         "label": "Enable \"Show Solution\" button",
         "type": "boolean",
         "importance": "low",
-        "default": "true",
-        "optional": "true"
+        "default": true,
+        "optional": true
       },
       {
         "name": "confirmCheckDialog",
@@ -398,7 +415,7 @@
         "importance": "low",
         "name": "confirmCheck",
         "type": "group",
-        "common": "true",
+        "common": true,
         "fields": [
           {
             "label": "Header text",
@@ -491,6 +508,13 @@
         "name": "missingAltText",
         "type": "text",
         "default": "Alt text missing"
+      },
+      {
+        "label": "Close modal button label",
+        "importance": "low",
+        "name": "closeModalText",
+        "type": "text",
+        "default": "Close modal"
       }
     ]
   }

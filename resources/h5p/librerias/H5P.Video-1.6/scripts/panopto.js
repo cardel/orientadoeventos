@@ -13,12 +13,15 @@ H5P.VideoPanopto = (function ($) {
     var self = this;
 
     self.volume = 100;
+    self.toSeek = undefined;
 
     var player;
     var playbackRate = 1;
     let canHasAutoplay;
     var id = 'h5p-panopto-' + numInstances;
     numInstances++;
+    let isLoaded = false;
+    let isPlayerReady = false;
 
     var $wrapper = $('<div/>');
     var $placeholder = $('<div/>', {
@@ -33,7 +36,6 @@ H5P.VideoPanopto = (function ($) {
       }
     }
     catch (err) {}
-    let canHasPlay = !canHasAutoplay;
 
     /**
      * Use the Panopto API to create a new player
@@ -45,7 +47,7 @@ H5P.VideoPanopto = (function ($) {
         return;
       }
 
-      if (window.EmbedApi === undefined) {
+      if (typeof EmbedApi === 'undefined') {
         // Load API first
         loadAPI(create);
         return;
@@ -55,6 +57,9 @@ H5P.VideoPanopto = (function ($) {
       if (width < 200) {
         width = 200;
       }
+
+      // Clear placeholder since iframe is appended and we don't want resize issues
+      $placeholder.html('');
 
       const videoId = getId(sources[0].path);
       player = new EmbedApi(id, {
@@ -74,15 +79,25 @@ H5P.VideoPanopto = (function ($) {
         },
         events: {
           onIframeReady: function () {
-            $placeholder.children(0).text('');
-            if (canHasAutoplay) {
+            isPlayerReady = true;
+            if (options.autoplay && canHasAutoplay) {
               player.loadVideo();
+              isLoaded = true;
             }
+
             self.trigger('containerLoaded');
             self.trigger('resize'); // Avoid black iframe if loading is slow
           },
           onReady: function () {
+            self.videoLoaded = true;
             self.trigger('loaded');
+
+            if (typeof self.oldTime === 'number') {
+              self.seek(self.oldTime);
+            }
+            else if (typeof self.startAt === 'number' && self.startAt > 0) {
+              self.seek(self.startAt);
+            }
             if (player.hasCaptions()) {
               const captions = [];
 
@@ -97,12 +112,17 @@ H5P.VideoPanopto = (function ($) {
 
               self.trigger('captions', captions);
             }
-
-            if (!canHasPlay) {
-              self.pause(); // Only autoplay if play() has been called before load
-            }
           },
           onStateChange: function (state) {
+            if ([H5P.Video.PLAYING, H5P.Video.PAUSED].includes(state) && typeof self.seekToTime === 'number') {
+              player.seekTo(self.seekToTime);
+              delete self.seekToTime;
+            }
+            // since panopto has different load sequence in IV, need additional condition here
+            if (self.WAS_RESET) {
+              self.WAS_RESET = false;
+            }
+
             // TODO: Playback rate fix for IE11?
             if (state > -1 && state < 4) {
               self.trigger('stateChange', state);
@@ -113,16 +133,16 @@ H5P.VideoPanopto = (function ($) {
           },
           onError: function (error) {
             if (error === ApiError.PlayWithSoundNotAllowed) {
-              setTimeout(function () {
-                self.unMute();
-              }, 10);
+              // pause and allow user to handle playing
+              self.pause();
+
+              self.unMute(); // because player is automuted on this error
             }
             else {
               self.trigger('error', l10n.unknownError);
             }
           },
           onLoginShown: function () {
-            $placeholder.children().first().remove(); // Remove loading message
             self.trigger('loaded'); // Resize parent
           }
         }
@@ -185,11 +205,16 @@ H5P.VideoPanopto = (function ($) {
      * @public
      */
     self.play = function () {
-      canHasPlay = true;
-      if (!player || !player.playVideo) {
+      if (!player || !player.playVideo || !isPlayerReady) {
         return;
       }
-      player.playVideo();
+      if (isLoaded || self.videoLoaded) {
+        player.playVideo();
+      }
+      else {
+        player.loadVideo(); // Loads and starts playing
+        isLoaded = true;
+      }
     };
 
     /**
@@ -198,7 +223,6 @@ H5P.VideoPanopto = (function ($) {
      * @public
      */
     self.pause = function () {
-      canHasPlay = false;
       if (!player || !player.pauseVideo) {
         return;
       }
@@ -218,12 +242,38 @@ H5P.VideoPanopto = (function ($) {
      * @param {Number} time
      */
     self.seek = function (time) {
-      if (!player || !player.seekTo) {
+      if (!player || !player.seekTo || !self.videoLoaded) {
+        return;
+      }
+      if (!player.isReady) {
+        self.seekToTime = time;
         return;
       }
 
       player.seekTo(time);
+
+      if (self.WAS_RESET) {
+        // need to check just to be sure, since state === 1 is unusable
+        delete self.seekToTime;
+        self.WAS_RESET = false;
+      }
     };
+
+    /**
+     * Recreate player with initial time
+     *
+     * @public
+     * @param {Number} time
+     */
+    self.resetPlayback = function (time) {
+      if (player && player.isReady && self.videoLoaded) {
+        self.seek(time);
+        self.pause();
+      }
+      else {
+        self.seekToTime = time;
+      }
+    }
 
     /**
      * Get elapsed time since video beginning.
@@ -305,6 +355,16 @@ H5P.VideoPanopto = (function ($) {
       }
 
       return player.isMuted();
+    };
+
+    /**
+     * Check video is loaded and ready to play
+     *
+     * @public
+     * @returns {Boolean}
+     */
+    self.isLoaded = function () {
+      return isPlayerReady;
     };
 
     /**
@@ -457,7 +517,7 @@ H5P.VideoPanopto = (function ($) {
    * @returns {String} Panopto video identifier
    */
   var getId = function (url) {
-    const matches = url.match(/^[^\/]+:\/\/([^\/]*panopto\.[^\/]+)\/Panopto\/.+\?id=(.+)$/);
+    const matches = url.match(/^[^\/]+:\/\/([^\/]+)\/Panopto\/.+\?id=(.+)$/);
     if (matches && matches.length === 3) {
       return [matches[1], matches[2]];
     }
@@ -478,7 +538,7 @@ H5P.VideoPanopto = (function ($) {
     else {
       // Load the API our self
       var tag = document.createElement('script');
-      tag.src = 'https://developers.panopto.com/scripts/embedapi.min.js';
+      tag.src = 'https://developers.panopto.com/scripts/v1.2.0/embedapi.min.js';
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
       window.onPanoptoEmbedApiReady = loaded;

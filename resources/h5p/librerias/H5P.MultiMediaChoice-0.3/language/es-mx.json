@@ -23,7 +23,10 @@
         "fields": [
           {
             "label": "Medio",
-            "description": "<h3> Imagen a mostrar como la opción. El texto alternativo es usado por el reporte.</h3>"
+            "description": "Medio a mostrar como una opción."
+          },
+          {
+            "label": "Imagen del poster"
           },
           {
             "label": "Correcto"
@@ -242,6 +245,10 @@
         {
           "label": "Texto si faltara el texto alterno para una imagen",
           "default": "Falta el texto alterno"
+        },
+        {
+          "label": "Etiqueta de cierre de botón modal",
+          "default": "Cerrar modal"
         }
       ]
     }
