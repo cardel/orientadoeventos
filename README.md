@@ -15,8 +15,9 @@ Las páginas HTML de la raíz se generan. El contenido está en estos archivos:
 
 | Qué se cambia | Archivo |
 |---|---|
-| Tema, objetivos, títulos de los videos y enlaces de cada clase | `datos/clases.json` |
+| Tema, objetivos, títulos y notas de los videos, y enlaces de cada clase | `datos/clases.json` |
 | Estructura de la portada, las clases y el contacto | `plantillas/` |
+| Programa académico en PDF | `documentos/programa-academico.pdf` |
 | Preguntas de un video | `resources/h5p/claseN/claseN.M/content/content.json` |
 
 Después de editar los datos o las plantillas:

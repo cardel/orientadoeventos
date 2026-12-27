@@ -172,7 +172,10 @@
         "enlace": "W3Schools",
         "url": "https://www.w3schools.com/java/java_encapsulation.asp"
       }
-    ]
+    ],
+    "notas": {
+      "3": "Precisión sobre el video: cuando no se escribe un modificador, Java no deja el atributo como público. Lo deja con acceso de paquete, es decir, visible solo para las clases del mismo paquete."
+    }
   },
   {
     "tema": "Herencia",
@@ -296,7 +299,10 @@
         "enlace": "Tutorial de Oracle",
         "url": "https://docs.oracle.com/javase/tutorial/uiswing/events/index.html"
       }
-    ]
+    ],
+    "notas": {
+      "1": "Precisión sobre el video: JFrame es una clase. La biblioteca de Java para interfaces gráficas a la que pertenece se llama Swing."
+    }
   },
   {
     "tema": "Layouts, dibujo y ratón",

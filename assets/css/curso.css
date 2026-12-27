@@ -92,3 +92,11 @@
   .header .logo .sitename { font-size: 22px; }
   .hero h1 { font-size: 30px; }
 }
+
+.nota-video {
+  margin: 0;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-left: 3px solid var(--accent-color);
+  background: color-mix(in srgb, var(--accent-color), transparent 95%);
+}

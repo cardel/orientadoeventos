@@ -69,6 +69,8 @@ def pagina_clase(n, clase):
     pestanas, paneles = [], []
     for v, titulo in enumerate(clase["videos"], 1):
         activa = v == 1
+        nota = clase.get("notas", {}).get(str(v))
+        pie = f'<p class="nota-video"><i class="bi bi-info-circle"></i> {escape(nota)}</p>' if nota else ""
         pestanas.append(
             f'                <button class="nav-link{" active" if activa else ""}" id="tab-{v}" type="button" role="tab"'
             f' data-bs-toggle="pill" data-bs-target="#content-{v}" data-video="{v}"'
@@ -76,7 +78,7 @@ def pagina_clase(n, clase):
         )
         paneles.append(
             f'                <div class="tab-pane fade{" show active" if activa else ""}" id="content-{v}"'
-            f' role="tabpanel" aria-labelledby="tab-{v}"><div id="h5p-container-{v}"></div></div>'
+            f' role="tabpanel" aria-labelledby="tab-{v}"><div id="h5p-container-{v}"></div>{pie}</div>'
         )
 
     apoyo = "\n".join(
