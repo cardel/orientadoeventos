@@ -4,6 +4,8 @@
 Uso: python3 herramientas/generar.py
 """
 import json
+import re
+import zipfile
 from html import escape
 from pathlib import Path
 from string import Template
@@ -60,6 +62,49 @@ def tarjeta(n, clase):
             </div>"""
 
 
+def texto(cadena):
+    """Escapa el texto y pasa a <code> lo que va entre comillas invertidas."""
+    return re.sub(r"`([^`]+)`", r"<code>\1</code>", escape(cadena, quote=False))
+
+
+def empaquetar(n):
+    """Crea el .zip con el código base de la clase, si lo tiene."""
+    carpeta = RAIZ / f"ejercicios/clase{n}"
+    if not carpeta.is_dir():
+        return None
+    destino = RAIZ / f"ejercicios/clase{n}.zip"
+    with zipfile.ZipFile(destino, "w", zipfile.ZIP_DEFLATED) as paquete:
+        for archivo in sorted(carpeta.rglob("*.java")):
+            # Fecha fija: el .zip solo cambia si cambia el código.
+            ficha = zipfile.ZipInfo(f"clase{n}/{archivo.relative_to(carpeta).as_posix()}", (2026, 1, 1, 0, 0, 0))
+            ficha.compress_type = zipfile.ZIP_DEFLATED
+            ficha.external_attr = 0o644 << 16
+            paquete.writestr(ficha, archivo.read_bytes())
+    return f"ejercicios/clase{n}.zip"
+
+
+def seccion_ejercicio(n, e):
+    pasos = "\n".join(f"                <li>{texto(p)}</li>" for p in e["pasos"])
+    if "salida" in e:
+        prueba = f'<h4>Resultado esperado</h4>\n              <pre tabindex="0"><code>{escape(e["salida"])}</code></pre>'
+    else:
+        prueba = f'<h4>Cómo comprobarlo</h4>\n              <p>{texto(e["comprobar"])}</p>'
+    paquete = empaquetar(n)
+    descarga = (
+        f'<a class="descarga-codigo" href="{paquete}" download><i class="bi bi-download"></i> Descargar código base</a>'
+        if paquete
+        else ""
+    )
+    return plantilla("ejercicio.html").substitute(
+        titulo=escape(e["titulo"]),
+        enunciado=texto(e["enunciado"]),
+        pasos=pasos,
+        prueba=prueba,
+        reto=texto(e["reto"]),
+        descarga=descarga,
+    )
+
+
 def pagina_clase(n, clase):
     if clase["imagen"]:
         figura = f'<img src="{clase["imagen"]}" class="img-fluid" alt="" />'
@@ -109,6 +154,7 @@ def pagina_clase(n, clase):
         ),
         pestanas="\n".join(pestanas),
         paneles="\n".join(paneles),
+        ejercicio=seccion_ejercicio(n, clase["ejercicio"]),
         apoyo=apoyo,
         anterior=paso(n - 1, "Clase anterior"),
         siguiente=paso(n + 1, "Clase siguiente"),

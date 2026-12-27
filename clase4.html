@@ -118,9 +118,39 @@
         </div>
       </section>
 
+      <section id="ejercicio" class="section ejercicio-clase">
+        <div class="container">
+          <h2>Ejercicio</h2>
+          <div class="row gy-4">
+            <div class="col-lg-6">
+              <h3>El jugador de un videojuego</h3>
+              <p>Complete la clase <code>Jugador</code>, que protege sus datos y solo los cambia por medio de sus métodos.</p>
+              <ol>
+                <li>Declare como privados los atributos <code>nombre</code>, <code>puntos</code> y <code>vidas</code>.</li>
+                <li>Haga que el constructor reciba el nombre y deje al jugador con 0 puntos y 3 vidas.</li>
+                <li>Complete los getters.</li>
+                <li>Haga que <code>sumarPuntos</code> ignore las cantidades negativas.</li>
+                <li>Haga que <code>perderVida</code> reste una vida sin bajar de 0.</li>
+                <li>Haga que <code>sigueEnJuego</code> retorne <code>true</code> mientras quede al menos una vida.</li>
+              </ol>
+              <a class="descarga-codigo" href="ejercicios/clase4.zip" download><i class="bi bi-download"></i> Descargar código base</a>
+            </div>
+            <div class="col-lg-6">
+              <h4>Resultado esperado</h4>
+              <pre tabindex="0"><code>Ana: 50 puntos, 2 vidas
+Luis: 0 puntos, 0 vidas
+Ana sigue en juego: true
+Luis sigue en juego: false</code></pre>
+              <h4>Reto</h4>
+              <p>Agregue el método <code>ganarVida</code>, que suma una vida sin pasar de 3. ¿Por qué conviene que <code>vidas</code> no tenga un setter público?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="why-us" class="section why-us">
         <div class="container">
-          <h2 class="mb-4">Para practicar y profundizar</h2>
+          <h2 class="mb-4">Para profundizar</h2>
           <div class="row gy-4">
             <div class="col-xl-4 col-md-6">
               <div class="icon-box d-flex flex-column justify-content-center align-items-center">

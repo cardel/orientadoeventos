@@ -100,3 +100,31 @@
   border-left: 3px solid var(--accent-color);
   background: color-mix(in srgb, var(--accent-color), transparent 95%);
 }
+
+.ejercicio-clase { padding-top: 0; scroll-margin-top: 80px; }
+.ejercicio-clase h2 { font-size: 28px; font-weight: 700; margin-bottom: 20px; }
+.ejercicio-clase h3 { font-size: 22px; font-weight: 700; }
+.ejercicio-clase h4 { font-size: 18px; font-weight: 700; }
+.ejercicio-clase li { margin-bottom: 8px; }
+.ejercicio-clase code { color: #b30b0b; overflow-wrap: anywhere; }
+.ejercicio-clase pre {
+  padding: 14px 16px;
+  font-size: 14px;
+  border-left: 3px solid var(--accent-color);
+  background: #f6f6f6;
+}
+.ejercicio-clase pre code { color: var(--default-color); overflow-wrap: normal; }
+.descarga-codigo {
+  display: inline-block;
+  padding: 10px 18px;
+  font-weight: 600;
+  color: #b30b0b;
+  border: 1px solid currentColor;
+}
+.descarga-codigo:hover,
+.descarga-codigo:focus-visible { color: #fff; background: #b30b0b; }
+
+/* El menú de clases se abre hacia la izquierda para no salirse de la pantalla. */
+@media (min-width: 1200px) {
+  .navmenu .dropdown ul { left: auto; right: 0; }
+}

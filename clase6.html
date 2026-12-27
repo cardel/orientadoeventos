@@ -118,9 +118,39 @@
         </div>
       </section>
 
+      <section id="ejercicio" class="section ejercicio-clase">
+        <div class="container">
+          <h2>Ejercicio</h2>
+          <div class="row gy-4">
+            <div class="col-lg-6">
+              <h3>Un equipo que ataca y se cura</h3>
+              <p>Use una clase abstracta para lo que es un personaje y una interfaz para lo que se puede curar.</p>
+              <ol>
+                <li>Convierta <code>Personaje</code> en una clase abstracta, con <code>atacar</code> como método abstracto.</li>
+                <li>Cree <code>Guerrero</code>, que hereda de <code>Personaje</code> e implementa <code>Curable</code>. Ataca con 15 y recibe la vida en el constructor.</li>
+                <li>Cree <code>Mago</code>, que hereda de <code>Personaje</code> y ataca con 20.</li>
+                <li>Cree <code>Mascota</code>, que implementa <code>Curable</code> y no es un personaje.</li>
+                <li>En <code>App</code>, cree a Bruna, guerrera con 100 de vida, a Kira, maga, y una mascota con 20 de vida. Agregue a Bruna y a Kira a <code>equipo</code>, y a Bruna y a la mascota a <code>heridos</code>.</li>
+              </ol>
+              <a class="descarga-codigo" href="ejercicios/clase6.zip" download><i class="bi bi-download"></i> Descargar código base</a>
+            </div>
+            <div class="col-lg-6">
+              <h4>Resultado esperado</h4>
+              <pre tabindex="0"><code>Bruna ataca con 15
+Kira ataca con 20
+Ataque del equipo: 35
+Vida: 105
+Vida: 25</code></pre>
+              <h4>Reto</h4>
+              <p>Intente crear un objeto con <code>new Personaje("Nico")</code> y lea el error. Después intente agregar a Kira a la lista <code>heridos</code> y explique qué pasa.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="why-us" class="section why-us">
         <div class="container">
-          <h2 class="mb-4">Para practicar y profundizar</h2>
+          <h2 class="mb-4">Para profundizar</h2>
           <div class="row gy-4">
             <div class="col-xl-4 col-md-6">
               <div class="icon-box d-flex flex-column justify-content-center align-items-center">

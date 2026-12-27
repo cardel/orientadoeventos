@@ -43,7 +43,19 @@
         "enlace": "Robocode",
         "url": "https://robocode.sourceforge.io"
       }
-    ]
+    ],
+    "ejercicio": {
+      "titulo": "Informe de temperaturas",
+      "enunciado": "El código base trae dos arreglos, uno con municipios y otro con sus temperaturas. Muestre un informe con esos datos.",
+      "pasos": [
+        "Recorra los arreglos con un `for` y muestre cada municipio con su temperatura.",
+        "Agregue la categoría: `fresco` si está por debajo de 25 grados, `templado` de 25 a 29 y `caliente` desde 30.",
+        "Calcule el promedio y busque el municipio con mayor temperatura.",
+        "Cuente cuántos municipios tienen 30 grados o más."
+      ],
+      "salida": "Buga: 28 grados, templado\nCali: 31 grados, caliente\nPalmira: 30 grados, caliente\nRoldanillo: 27 grados, templado\nSevilla: 22 grados, fresco\nZarzal: 33 grados, caliente\nCartago: 25 grados, templado\nPromedio: 28.0\nMunicipio con mayor temperatura: Zarzal\nMunicipios con 30 grados o más: 3",
+      "reto": "Guarde los municipios calientes en un `ArrayList` y recórralo para mostrarlos."
+    }
   },
   {
     "tema": "Introducción a Git",
@@ -87,7 +99,20 @@
         "enlace": "Learn Git Branching",
         "url": "https://learngitbranching.js.org/?locale=es_ES"
       }
-    ]
+    ],
+    "ejercicio": {
+      "titulo": "Un recetario en GitHub",
+      "enunciado": "Cree un repositorio, súbale un cambio y agregue una receta en una rama aparte.",
+      "pasos": [
+        "Cree en GitHub un repositorio público llamado `recetario`, con un archivo README.",
+        "Conéctelo con una carpeta de su equipo, como en el video 2.4.",
+        "Escriba en el README qué guarda el repositorio. Suba el cambio a `main` con `git add`, `git commit` y `git push`.",
+        "Cree la rama `primera-receta` con `git checkout -b`.",
+        "Agregue en esa rama el archivo `receta.txt`, con los ingredientes y los pasos de una receta, y súbala a GitHub."
+      ],
+      "comprobar": "En GitHub, `receta.txt` aparece al escoger la rama `primera-receta` y no aparece en `main`.",
+      "reto": "Vuelva a `main` con `git switch main` y mire la carpeta. ¿Dónde quedó `receta.txt`? Regrese a la rama y compruébelo."
+    }
   },
   {
     "tema": "Git avanzado",
@@ -131,7 +156,20 @@
         "enlace": "Atlassian",
         "url": "https://www.atlassian.com/git"
       }
-    ]
+    ],
+    "ejercicio": {
+      "titulo": "Una tarea en equipo",
+      "enunciado": "En parejas, lleven una tarea desde el issue hasta `main` en el repositorio de la clase 2.",
+      "pasos": [
+        "Inviten a la otra persona como colaboradora del repositorio.",
+        "Creen un issue que describa una receta por agregar y asígnenlo a una de las dos personas.",
+        "Quien tiene la tarea crea una rama desde el issue, agrega la receta y sube el cambio.",
+        "Abra un pull request hacia `main` y pida la revisión de la otra persona.",
+        "Quien revisa pide al menos un ajuste. Con el ajuste hecho, aprueba y se hace el merge."
+      ],
+      "comprobar": "El pull request queda en estado Merged, con una revisión aprobada, y la receta aparece en `main`.",
+      "reto": "Creen una rama con dos commits, cada uno con una receta distinta. Lleven solo uno a otra rama con `git cherry-pick`."
+    }
   },
   {
     "tema": "Clases y encapsulación",
@@ -175,6 +213,20 @@
     ],
     "notas": {
       "3": "Precisión sobre el video: cuando no se escribe un modificador, Java no deja el atributo como público. Lo deja con acceso de paquete, es decir, visible solo para las clases del mismo paquete."
+    },
+    "ejercicio": {
+      "titulo": "El jugador de un videojuego",
+      "enunciado": "Complete la clase `Jugador`, que protege sus datos y solo los cambia por medio de sus métodos.",
+      "pasos": [
+        "Declare como privados los atributos `nombre`, `puntos` y `vidas`.",
+        "Haga que el constructor reciba el nombre y deje al jugador con 0 puntos y 3 vidas.",
+        "Complete los getters.",
+        "Haga que `sumarPuntos` ignore las cantidades negativas.",
+        "Haga que `perderVida` reste una vida sin bajar de 0.",
+        "Haga que `sigueEnJuego` retorne `true` mientras quede al menos una vida."
+      ],
+      "salida": "Ana: 50 puntos, 2 vidas\nLuis: 0 puntos, 0 vidas\nAna sigue en juego: true\nLuis sigue en juego: false",
+      "reto": "Agregue el método `ganarVida`, que suma una vida sin pasar de 3. ¿Por qué conviene que `vidas` no tenga un setter público?"
     }
   },
   {
@@ -214,7 +266,20 @@
         "enlace": "W3Schools",
         "url": "https://www.w3schools.com/java/java_inheritance.asp"
       }
-    ]
+    ],
+    "ejercicio": {
+      "titulo": "Guerreros y magos",
+      "enunciado": "A partir de la clase `Personaje`, cree dos subclases que atacan de forma distinta.",
+      "pasos": [
+        "Cree `Guerrero`, que hereda de `Personaje` y agrega el atributo `fuerza`. Su constructor usa `super`.",
+        "Sobreescriba `atacar` en `Guerrero`: retorna el ataque de la superclase más la fuerza.",
+        "Cree `Mago`, que hereda de `Personaje` y agrega el atributo `energia`.",
+        "Sobreescriba `atacar` en `Mago`: si tiene 10 de energía o más, gasta 10 y retorna el doble del ataque. Si no, retorna el ataque normal.",
+        "Quite los comentarios de `App` y ejecute el programa."
+      ],
+      "salida": "Nico ataca con 5\nBruna ataca con 15\nKira ataca con 20\nKira ataca con 20\nKira ataca con 10",
+      "reto": "Cree `Arquero`, con un número de flechas. Cada ataque gasta una y, sin flechas, el ataque es 0."
+    }
   },
   {
     "tema": "Clases abstractas e interfaces",
@@ -255,7 +320,20 @@
         "enlace": "W3Schools",
         "url": "https://www.w3schools.com/java/java_interface.asp"
       }
-    ]
+    ],
+    "ejercicio": {
+      "titulo": "Un equipo que ataca y se cura",
+      "enunciado": "Use una clase abstracta para lo que es un personaje y una interfaz para lo que se puede curar.",
+      "pasos": [
+        "Convierta `Personaje` en una clase abstracta, con `atacar` como método abstracto.",
+        "Cree `Guerrero`, que hereda de `Personaje` e implementa `Curable`. Ataca con 15 y recibe la vida en el constructor.",
+        "Cree `Mago`, que hereda de `Personaje` y ataca con 20.",
+        "Cree `Mascota`, que implementa `Curable` y no es un personaje.",
+        "En `App`, cree a Bruna, guerrera con 100 de vida, a Kira, maga, y una mascota con 20 de vida. Agregue a Bruna y a Kira a `equipo`, y a Bruna y a la mascota a `heridos`."
+      ],
+      "salida": "Bruna ataca con 15\nKira ataca con 20\nAtaque del equipo: 35\nVida: 105\nVida: 25",
+      "reto": "Intente crear un objeto con `new Personaje(\"Nico\")` y lea el error. Después intente agregar a Kira a la lista `heridos` y explique qué pasa."
+    }
   },
   {
     "tema": "Interfaces gráficas y eventos",
@@ -302,6 +380,19 @@
     ],
     "notas": {
       "1": "Precisión sobre el video: JFrame es una clase. La biblioteca de Java para interfaces gráficas a la que pertenece se llama Swing."
+    },
+    "ejercicio": {
+      "titulo": "Creador de personajes",
+      "enunciado": "La ventana ya tiene sus componentes. Haga que responda a lo que escoge el usuario y calcule el costo del personaje.",
+      "pasos": [
+        "Implemente `ActionListener` e `ItemListener` en `VentanaPersonaje`.",
+        "Registre la escucha de la lista, de las dos casillas y del botón.",
+        "Lleve el costo en atributos: Guerrero cuesta 100 y Mago 80. El escudo suma 20 y la capa 15.",
+        "Descuente el valor de una casilla cuando se desmarca.",
+        "Muestre el costo en la consola cuando se presiona Crear."
+      ],
+      "comprobar": "Con Mago, escudo y capa, el botón muestra `Costo del personaje: 115`. Al desmarcar la capa y presionar de nuevo, muestra `Costo del personaje: 100`.",
+      "reto": "Agregue la dificultad con tres `JRadioButton` en un `ButtonGroup` y muestre la opción escogida al presionar Crear."
     }
   },
   {
@@ -344,7 +435,20 @@
         "enlace": "Tutorial de Oracle",
         "url": "https://docs.oracle.com/javase/tutorial/uiswing/events/mouselistener.html"
       }
-    ]
+    ],
+    "ejercicio": {
+      "titulo": "Un tablero y una diana",
+      "enunciado": "Arme el tablero de tres en raya con layouts y dibuje una diana que responde al clic.",
+      "pasos": [
+        "En `VentanaTablero`, use `BorderLayout`: una etiqueta con el título al norte y un botón Reiniciar al sur.",
+        "Ponga en el centro un `JPanel` con `GridLayout` de 3 por 3 y nueve botones numerados.",
+        "En `VentanaDiana`, dibuje un cuadrado azul de 200 de lado desde el punto (100, 100).",
+        "Dibuje dentro dos círculos concéntricos con un color creado por usted en RGB.",
+        "Implemente `MouseListener`. Al hacer clic, muestre en la consola si el punto cae dentro del cuadrado y cuántos aciertos van."
+      ],
+      "comprobar": "Un clic en el centro de la diana cuenta como acierto. Un clic cerca del borde de la ventana cuenta como fallo.",
+      "reto": "Dé tres puntos si el clic cae en el cuadrado que encierra el círculo pequeño y un punto si cae en el resto de la diana."
+    }
   },
   {
     "tema": "Modelo, vista y controlador",
@@ -386,6 +490,18 @@
         "enlace": "Tutorial de Oracle",
         "url": "https://docs.oracle.com/javase/tutorial/uiswing/events/index.html"
       }
-    ]
+    ],
+    "ejercicio": {
+      "titulo": "Marcador de un partido",
+      "enunciado": "Complete un marcador de fútbol con el mismo patrón de la calculadora: el modelo guarda los goles, la vista habla con el usuario y el controlador los conecta.",
+      "pasos": [
+        "Lea `MarcadorInterfaz` y `MarcadorTerminal`, que ya están completas, y ubique dónde se llama al controlador.",
+        "En el modelo, complete `anotarLocal` y `anotarVisitante`.",
+        "En el controlador, complete `actionPerformed`: según el equipo, pide al modelo que anote el gol y a la interfaz que muestre el marcador.",
+        "Ejecute el programa y anote dos goles del local y uno del visitante."
+      ],
+      "salida": "1. Gol local  2. Gol visitante  0. Salir\n1\nLocal 1 - 0 Visitante\n1. Gol local  2. Gol visitante  0. Salir\n1\nLocal 2 - 0 Visitante\n1. Gol local  2. Gol visitante  0. Salir\n2\nLocal 2 - 1 Visitante\n1. Gol local  2. Gol visitante  0. Salir\n0",
+      "reto": "Cree `MarcadorGUI`, una vista con dos botones que implementa `MarcadorInterfaz`, y agregue al controlador lo que falta para distinguir los botones. El modelo no cambia."
+    }
   }
 ]

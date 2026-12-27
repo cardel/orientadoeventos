@@ -120,9 +120,44 @@
         </div>
       </section>
 
+      <section id="ejercicio" class="section ejercicio-clase">
+        <div class="container">
+          <h2>Ejercicio</h2>
+          <div class="row gy-4">
+            <div class="col-lg-6">
+              <h3>Marcador de un partido</h3>
+              <p>Complete un marcador de fútbol con el mismo patrón de la calculadora: el modelo guarda los goles, la vista habla con el usuario y el controlador los conecta.</p>
+              <ol>
+                <li>Lea <code>MarcadorInterfaz</code> y <code>MarcadorTerminal</code>, que ya están completas, y ubique dónde se llama al controlador.</li>
+                <li>En el modelo, complete <code>anotarLocal</code> y <code>anotarVisitante</code>.</li>
+                <li>En el controlador, complete <code>actionPerformed</code>: según el equipo, pide al modelo que anote el gol y a la interfaz que muestre el marcador.</li>
+                <li>Ejecute el programa y anote dos goles del local y uno del visitante.</li>
+              </ol>
+              <a class="descarga-codigo" href="ejercicios/clase9.zip" download><i class="bi bi-download"></i> Descargar código base</a>
+            </div>
+            <div class="col-lg-6">
+              <h4>Resultado esperado</h4>
+              <pre tabindex="0"><code>1. Gol local  2. Gol visitante  0. Salir
+1
+Local 1 - 0 Visitante
+1. Gol local  2. Gol visitante  0. Salir
+1
+Local 2 - 0 Visitante
+1. Gol local  2. Gol visitante  0. Salir
+2
+Local 2 - 1 Visitante
+1. Gol local  2. Gol visitante  0. Salir
+0</code></pre>
+              <h4>Reto</h4>
+              <p>Cree <code>MarcadorGUI</code>, una vista con dos botones que implementa <code>MarcadorInterfaz</code>, y agregue al controlador lo que falta para distinguir los botones. El modelo no cambia.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="why-us" class="section why-us">
         <div class="container">
-          <h2 class="mb-4">Para practicar y profundizar</h2>
+          <h2 class="mb-4">Para profundizar</h2>
           <div class="row gy-4">
             <div class="col-xl-4 col-md-6">
               <div class="icon-box d-flex flex-column justify-content-center align-items-center">

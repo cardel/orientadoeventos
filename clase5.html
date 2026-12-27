@@ -114,9 +114,39 @@
         </div>
       </section>
 
+      <section id="ejercicio" class="section ejercicio-clase">
+        <div class="container">
+          <h2>Ejercicio</h2>
+          <div class="row gy-4">
+            <div class="col-lg-6">
+              <h3>Guerreros y magos</h3>
+              <p>A partir de la clase <code>Personaje</code>, cree dos subclases que atacan de forma distinta.</p>
+              <ol>
+                <li>Cree <code>Guerrero</code>, que hereda de <code>Personaje</code> y agrega el atributo <code>fuerza</code>. Su constructor usa <code>super</code>.</li>
+                <li>Sobreescriba <code>atacar</code> en <code>Guerrero</code>: retorna el ataque de la superclase más la fuerza.</li>
+                <li>Cree <code>Mago</code>, que hereda de <code>Personaje</code> y agrega el atributo <code>energia</code>.</li>
+                <li>Sobreescriba <code>atacar</code> en <code>Mago</code>: si tiene 10 de energía o más, gasta 10 y retorna el doble del ataque. Si no, retorna el ataque normal.</li>
+                <li>Quite los comentarios de <code>App</code> y ejecute el programa.</li>
+              </ol>
+              <a class="descarga-codigo" href="ejercicios/clase5.zip" download><i class="bi bi-download"></i> Descargar código base</a>
+            </div>
+            <div class="col-lg-6">
+              <h4>Resultado esperado</h4>
+              <pre tabindex="0"><code>Nico ataca con 5
+Bruna ataca con 15
+Kira ataca con 20
+Kira ataca con 20
+Kira ataca con 10</code></pre>
+              <h4>Reto</h4>
+              <p>Cree <code>Arquero</code>, con un número de flechas. Cada ataque gasta una y, sin flechas, el ataque es 0.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="why-us" class="section why-us">
         <div class="container">
-          <h2 class="mb-4">Para practicar y profundizar</h2>
+          <h2 class="mb-4">Para profundizar</h2>
           <div class="row gy-4">
             <div class="col-xl-4 col-md-6">
               <div class="icon-box d-flex flex-column justify-content-center align-items-center">

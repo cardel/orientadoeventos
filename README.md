@@ -17,6 +17,8 @@ Las páginas HTML de la raíz se generan. El contenido está en estos archivos:
 |---|---|
 | Tema, objetivos, títulos y notas de los videos, y enlaces de cada clase | `datos/clases.json` |
 | Estructura de la portada, las clases y el contacto | `plantillas/` |
+| Enunciado del ejercicio de cada clase | `datos/clases.json`, campo `ejercicio` |
+| Código base de los ejercicios | `ejercicios/claseN/` |
 | Programa académico en PDF | `documentos/programa-academico.pdf` |
 | Preguntas de un video | `resources/h5p/claseN/claseN.M/content/content.json` |
 
@@ -29,7 +31,9 @@ H5P.Video 1.6.81. Esta última viene de la rama `release` de `h5p/h5p-video`,
 porque la 1.6.66 que trae el paquete descargable deja en negro los videos de
 YouTube.
 
-Después de editar los datos o las plantillas:
+El generador empaqueta cada `ejercicios/claseN/` en un `.zip` para descargar.
+
+Después de editar los datos, las plantillas o el código base:
 
 ```bash
 python3 herramientas/generar.py
