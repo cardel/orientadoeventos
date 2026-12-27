@@ -1,0 +1,94 @@
+/* Estilos propios del curso, sobre la plantilla Mentor. */
+.header .logo .sitename {
+  font-size: 30px;
+  margin: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  font-family: var(--heading-font);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.page-title .heading { padding: 48px 0; }
+.page-title .heading h1 { font-size: 34px; }
+
+#clases { scroll-margin-top: 80px; }
+
+.tarjeta-clase {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+  border-top: 4px solid var(--accent-color);
+  color: var(--default-color);
+}
+.tarjeta-clase:hover,
+.tarjeta-clase:focus-visible {
+  color: var(--default-color);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 12%);
+}
+.tarjeta-clase .numero { color: var(--accent-color); font-weight: 600; }
+.tarjeta-clase h3 { font-size: 22px; font-weight: 700; margin: 6px 0 10px; }
+.tarjeta-clase .cantidad { margin-top: auto; font-size: 14px; }
+
+.icono-clase {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent-color), transparent 93%);
+  color: var(--accent-color);
+  font-size: 104px;
+}
+.about-us img { max-height: 340px; }
+
+.videos-clase { padding-top: 0; }
+.videos-clase h2,
+.about-us h2,
+.why-us h2,
+#clases h2 { font-size: 28px; font-weight: 700; }
+
+.lista-videos .nav-link {
+  text-align: left;
+  color: var(--default-color);
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  padding: 10px 14px;
+}
+.lista-videos .nav-link:hover { background: color-mix(in srgb, var(--accent-color), transparent 95%); }
+.lista-videos .nav-link.active {
+  color: #b30b0b;
+  font-weight: 600;
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
+  border-left-color: var(--accent-color);
+}
+.error-video { padding: 1rem; color: #b00020; }
+
+.why-us .icon-box h3 { font-size: 20px; font-weight: 700; margin: 10px 0 16px; }
+
+.pasos-clase {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 60px;
+}
+.pasos-clase a {
+  max-width: 48%;
+  padding: 12px 18px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+}
+.pasos-clase a:last-child { text-align: right; margin-left: auto; }
+.pasos-clase small { display: block; color: var(--default-color); }
+
+@media (max-width: 640px) {
+  .header .logo .sitename { font-size: 22px; }
+  .hero h1 { font-size: 30px; }
+}

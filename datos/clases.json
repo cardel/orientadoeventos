@@ -1,0 +1,385 @@
+[
+  {
+    "tema": "Introducción a Java",
+    "intro": "En esta primera clase se instala el entorno y se ven los conceptos básicos de Java.",
+    "puntos": [
+      "Instalar Java y Visual Studio Code",
+      "Sintaxis básica de Java",
+      "Tipos de datos, condicionales, ciclos y arreglos"
+    ],
+    "imagen": "assets/img/about-2.png",
+    "icono": null,
+    "videos": [
+      "Instalar Java",
+      "Configurar Visual Studio Code",
+      "Método main",
+      "Atajos y consejos básicos",
+      "Tipos de datos",
+      "Números enteros",
+      "Comentarios y condicionales",
+      "Arreglos y ciclo for",
+      "For, while y do while",
+      "ArrayList"
+    ],
+    "apoyo": [
+      {
+        "titulo": "Codewars",
+        "icono": "bi-chat-square-dots",
+        "texto": "Plataforma para practicar programación con desafíos cortos, llamados katas, en varios lenguajes.",
+        "enlace": "Codewars",
+        "url": "https://www.codewars.com"
+      },
+      {
+        "titulo": "Codegym",
+        "icono": "bi-joystick",
+        "texto": "Plataforma para aprender Java con ejercicios prácticos y desafíos.",
+        "enlace": "Codegym",
+        "url": "https://codegym.cc"
+      },
+      {
+        "titulo": "Extra: Robocode",
+        "icono": "bi-robot",
+        "texto": "Juego educativo en el que se programan robots virtuales que combaten entre sí.",
+        "enlace": "Robocode",
+        "url": "https://robocode.sourceforge.io"
+      }
+    ]
+  },
+  {
+    "tema": "Introducción a Git",
+    "intro": "En esta clase se ven los conceptos básicos de Git y GitHub.",
+    "puntos": [
+      "Instalar y configurar Git",
+      "Repositorios, archivo README y primer commit",
+      "Ramas: qué son y cómo se crean"
+    ],
+    "imagen": "assets/img/git.png",
+    "icono": null,
+    "videos": [
+      "Introducción a GitHub",
+      "Más sobre los repositorios",
+      "Configurar Git",
+      "Conectarse a Git desde el computador",
+      "README y Markdown",
+      "El primer commit",
+      "Entender las ramas",
+      "Crear la primera rama"
+    ],
+    "apoyo": [
+      {
+        "titulo": "Hola mundo en GitHub",
+        "icono": "bi-github",
+        "texto": "Tutorial de GitHub para crear un repositorio, una rama y un pull request.",
+        "enlace": "GitHub Docs",
+        "url": "https://docs.github.com/es/get-started/using-github/hello-world"
+      },
+      {
+        "titulo": "Pro Git",
+        "icono": "bi-book",
+        "texto": "Libro de Git en español, de lectura libre en línea.",
+        "enlace": "Pro Git",
+        "url": "https://git-scm.com/book/es/v2"
+      },
+      {
+        "titulo": "Learn Git Branching",
+        "icono": "bi-joystick",
+        "texto": "Ejercicios interactivos para practicar ramas en el navegador.",
+        "enlace": "Learn Git Branching",
+        "url": "https://learngitbranching.js.org/?locale=es_ES"
+      }
+    ]
+  },
+  {
+    "tema": "Git avanzado",
+    "intro": "Los conceptos avanzados de Git y GitHub se trabajan en equipo con la metodología Jigsaw.",
+    "puntos": [
+      "Conocer la metodología Jigsaw",
+      "Pull requests, issues, proyectos y GitHub Actions",
+      "Cherry-pick, opciones de merge y submódulos"
+    ],
+    "imagen": "assets/img/jizsaw.png",
+    "icono": null,
+    "videos": [
+      "Introducción a los pull requests",
+      "Pull requests y ramas",
+      "Finalizar un pull request",
+      "Proyectos e issues",
+      "GitHub Actions",
+      "Git cherry-pick",
+      "Opciones de git merge",
+      "Subárboles y submódulos"
+    ],
+    "apoyo": [
+      {
+        "titulo": "Hola mundo en GitHub",
+        "icono": "bi-github",
+        "texto": "Tutorial de GitHub para crear un repositorio, una rama y un pull request.",
+        "enlace": "GitHub Docs",
+        "url": "https://docs.github.com/es/get-started/using-github/hello-world"
+      },
+      {
+        "titulo": "W3Schools",
+        "icono": "bi-code-slash",
+        "texto": "Tutorial de Git con ejemplos y ejercicios cortos.",
+        "enlace": "W3Schools",
+        "url": "https://www.w3schools.com/git/"
+      },
+      {
+        "titulo": "Atlassian",
+        "icono": "bi-journal-text",
+        "texto": "Guías de Git, desde los comandos básicos hasta los flujos de trabajo en equipo.",
+        "enlace": "Atlassian",
+        "url": "https://www.atlassian.com/git"
+      }
+    ]
+  },
+  {
+    "tema": "Clases y encapsulación",
+    "intro": "En esta clase se definen clases propias y se controla el acceso a sus datos.",
+    "puntos": [
+      "Clases, atributos y constructores",
+      "Métodos",
+      "Visibilidad, getters y setters"
+    ],
+    "imagen": null,
+    "icono": "bi-box",
+    "videos": [
+      "Introducción a las clases",
+      "Métodos",
+      "Visibilidad de los datos",
+      "Getters y setters",
+      "Consejos y consideraciones finales"
+    ],
+    "apoyo": [
+      {
+        "titulo": "Clases en Java",
+        "icono": "bi-box",
+        "texto": "Tutorial de Oracle sobre la declaración de clases, constructores y métodos. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/java/javaOO/classes.html"
+      },
+      {
+        "titulo": "Control de acceso",
+        "icono": "bi-shield-lock",
+        "texto": "Tabla de los niveles public, protected, private y de paquete. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html"
+      },
+      {
+        "titulo": "Encapsulación",
+        "icono": "bi-code-slash",
+        "texto": "Ejemplos cortos de getters y setters. En inglés.",
+        "enlace": "W3Schools",
+        "url": "https://www.w3schools.com/java/java_encapsulation.asp"
+      }
+    ]
+  },
+  {
+    "tema": "Herencia",
+    "intro": "En esta clase se reutiliza el código de una clase en otras por medio de la herencia.",
+    "puntos": [
+      "Superclases y subclases",
+      "La palabra clave super",
+      "Sobreescritura de métodos"
+    ],
+    "imagen": null,
+    "icono": "bi-diagram-3",
+    "videos": [
+      "Repaso de herencia",
+      "Aplicar la herencia",
+      "Discusión final de herencia"
+    ],
+    "apoyo": [
+      {
+        "titulo": "Herencia en Java",
+        "icono": "bi-diagram-3",
+        "texto": "Tutorial de Oracle sobre subclases y lo que heredan. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html"
+      },
+      {
+        "titulo": "Sobreescribir métodos",
+        "icono": "bi-pencil-square",
+        "texto": "Reglas para redefinir un método de la superclase. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/java/IandI/override.html"
+      },
+      {
+        "titulo": "Ejemplos de herencia",
+        "icono": "bi-code-slash",
+        "texto": "Ejemplos cortos con extends. En inglés.",
+        "enlace": "W3Schools",
+        "url": "https://www.w3schools.com/java/java_inheritance.asp"
+      }
+    ]
+  },
+  {
+    "tema": "Clases abstractas e interfaces",
+    "intro": "En esta clase se ve cuándo conviene una clase abstracta y cuándo una interfaz.",
+    "puntos": [
+      "Límites de la herencia",
+      "Clases y métodos abstractos",
+      "Interfaces y sus usos"
+    ],
+    "imagen": null,
+    "icono": "bi-layers",
+    "videos": [
+      "Problemas con la herencia",
+      "Clases abstractas",
+      "Más sobre clases abstractas",
+      "Interfaces",
+      "Usos de clases abstractas e interfaces"
+    ],
+    "apoyo": [
+      {
+        "titulo": "Clases abstractas",
+        "icono": "bi-layers",
+        "texto": "Tutorial de Oracle con la comparación entre clases abstractas e interfaces. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html"
+      },
+      {
+        "titulo": "Interfaces",
+        "icono": "bi-plug",
+        "texto": "Tutorial de Oracle sobre la definición y el uso de interfaces. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/java/IandI/createinterface.html"
+      },
+      {
+        "titulo": "Ejemplos de interfaces",
+        "icono": "bi-code-slash",
+        "texto": "Ejemplos cortos con implements. En inglés.",
+        "enlace": "W3Schools",
+        "url": "https://www.w3schools.com/java/java_interface.asp"
+      }
+    ]
+  },
+  {
+    "tema": "Interfaces gráficas y eventos",
+    "intro": "En esta clase se construyen ventanas con Swing y se responde a las acciones del usuario.",
+    "puntos": [
+      "Ventanas, contenedores y layouts",
+      "Campos, botones y etiquetas",
+      "Listeners y eventos"
+    ],
+    "imagen": null,
+    "icono": "bi-window",
+    "videos": [
+      "Introducción a las interfaces gráficas",
+      "Contenedor",
+      "Layout",
+      "Campos importantes",
+      "Listeners",
+      "Más eventos",
+      "Ítems",
+      "Más sobre ítems"
+    ],
+    "apoyo": [
+      {
+        "titulo": "Primeros pasos con Swing",
+        "icono": "bi-window",
+        "texto": "Tutorial de Oracle para crear la primera ventana. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/uiswing/start/index.html"
+      },
+      {
+        "titulo": "Componentes de Swing",
+        "icono": "bi-ui-checks",
+        "texto": "Guía de cada componente, con ejemplos. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/uiswing/components/index.html"
+      },
+      {
+        "titulo": "Eventos en Swing",
+        "icono": "bi-lightning",
+        "texto": "Lección sobre cómo escribir listeners. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/uiswing/events/index.html"
+      }
+    ]
+  },
+  {
+    "tema": "Layouts, dibujo y ratón",
+    "intro": "En esta clase se organizan interfaces con varios paneles, se dibujan figuras y se atienden eventos del ratón.",
+    "puntos": [
+      "BorderLayout, GridLayout y paneles",
+      "Dibujo de figuras en un Canvas",
+      "Eventos del ratón"
+    ],
+    "imagen": null,
+    "icono": "bi-palette",
+    "videos": [
+      "BorderLayout",
+      "GridLayout",
+      "Paneles",
+      "Canvas",
+      "Figuras",
+      "Eventos del ratón"
+    ],
+    "apoyo": [
+      {
+        "titulo": "Guía visual de layouts",
+        "icono": "bi-grid-1x2",
+        "texto": "Muestra cómo se ve cada layout de Swing. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/uiswing/layout/visual.html"
+      },
+      {
+        "titulo": "Dibujo en Swing",
+        "icono": "bi-palette",
+        "texto": "Lección sobre cómo pintar en un componente. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/uiswing/painting/index.html"
+      },
+      {
+        "titulo": "Eventos del ratón",
+        "icono": "bi-mouse",
+        "texto": "Guía para escribir un MouseListener. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/uiswing/events/mouselistener.html"
+      }
+    ]
+  },
+  {
+    "tema": "Modelo, vista y controlador",
+    "intro": "En esta clase se separa una calculadora en modelo, vista y controlador, primero en la terminal y luego con interfaz gráfica.",
+    "puntos": [
+      "Responsabilidad de cada parte",
+      "Interfaz entre la vista y el controlador",
+      "Calculadora en terminal y con interfaz gráfica"
+    ],
+    "imagen": null,
+    "icono": "bi-diagram-2",
+    "videos": [
+      "Introducción a MVC",
+      "Modelo e interfaz",
+      "Interfaz e inicio del controlador",
+      "Controlador",
+      "MVC en la terminal",
+      "MVC completo con interfaz gráfica"
+    ],
+    "apoyo": [
+      {
+        "titulo": "MVC en Java",
+        "icono": "bi-diagram-2",
+        "texto": "Artículo de Oracle sobre el diseño de aplicaciones de escritorio con MVC. En inglés.",
+        "enlace": "Artículo de Oracle",
+        "url": "https://www.oracle.com/technical-resources/articles/java/java-se-app-design-with-mvc.html"
+      },
+      {
+        "titulo": "Arquitecturas de interfaces",
+        "icono": "bi-journal-text",
+        "texto": "Martin Fowler compara MVC con otras formas de organizar una interfaz. En inglés.",
+        "enlace": "Martin Fowler",
+        "url": "https://martinfowler.com/eaaDev/uiArchs.html"
+      },
+      {
+        "titulo": "Eventos en Swing",
+        "icono": "bi-lightning",
+        "texto": "Lección sobre cómo escribir listeners, que en la clase implementa el controlador. En inglés.",
+        "enlace": "Tutorial de Oracle",
+        "url": "https://docs.oracle.com/javase/tutorial/uiswing/events/index.html"
+      }
+    ]
+  }
+]

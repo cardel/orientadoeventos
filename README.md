@@ -1,7 +1,35 @@
-# H5P Standalone hosted on GitHub Pages example site
+# Fundamentos de programación orientada a eventos
 
-This repository contains an example H5P standalone static website hosted on GitHub Pages.
+Curso con 59 videos interactivos en nueve clases: Java, Git, programación
+orientada a objetos, interfaces gráficas con Swing y MVC.
 
-[How to Use H5P Standalone tutorial](https://www.animmouse.com/p/how-to-use-h5p-standalone/)
+Publicado en https://cardel.github.io/orientadoeventos/
 
-.nojekyll file in order to bypass Jekyll processing on GitHub Pages.
+## Autores
+
+Joshua Triana, Carlos Delgado y Diana Margarita Díaz.
+
+## Cómo se edita
+
+Las páginas HTML de la raíz se generan. El contenido está en estos archivos:
+
+| Qué se cambia | Archivo |
+|---|---|
+| Tema, objetivos, títulos de los videos y enlaces de cada clase | `datos/clases.json` |
+| Estructura de la portada, las clases y el contacto | `plantillas/` |
+| Preguntas de un video | `resources/h5p/claseN/claseN.M/content/content.json` |
+
+Después de editar los datos o las plantillas:
+
+```bash
+python3 herramientas/generar.py
+python3 -m http.server 8000
+```
+
+El sitio queda en http://localhost:8000. Al subir a `main`, GitHub Actions lo
+publica.
+
+## Componentes
+
+- [h5p-standalone](https://github.com/tunapanda/h5p-standalone) muestra las actividades H5P.
+- Plantilla Mentor, de [BootstrapMade](https://bootstrapmade.com/).
