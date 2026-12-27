@@ -2,128 +2,219 @@
   "interactiveVideo": {
     "video": {
       "startScreenOptions": {
-        "title": "Readme y Markdown",
+        "title": "MVC completo con interfaz gráfica",
         "hideStartTitle": false
       },
       "textTracks": {
         "videoTrack": [
           {
-            "label": "Subt\u00edtulos",
+            "label": "Subtítulos",
             "kind": "subtitles",
             "srcLang": "en"
           }
         ]
       },
-  "files": [
-    {
-      "path": "https://youtu.be/4BsqSTV_xqk?si=f0NkXh8D70iJx05z",
-      "mime": "video/YouTube",
-      "copyright": {
-        "license": "U"
-      }
-    }
-  ]
+      "files": [
+        {
+          "path": "https://youtu.be/4BsqSTV_xqk?si=f0NkXh8D70iJx05z",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
     },
     "assets": {
-     "interactions": [
-    {
-      "x": 0,
-      "y": 0,
-      "width": 40,
-      "height": 22.5,
-      "duration": {
-        "from": 385,
-        "to": 395
-      },
-      "libraryTitle": "Multiple Choice",
-      "action": {
-        "library": "H5P.MultiChoice 1.16",
-        "params": {
-          "question": "¿Cuál es el método adecuado para mostrar la interfaz gráfica de la calculadora?",
-          "answers": [
-            {
-              "text": "setVisible(true) en el método iniciar",
-              "correct": true
-            },
-            {
-              "text": "setVisible(true) en el constructor",
-              "correct": false
-            },
-            {
-              "text": "setVisible(false) en el método iniciar",
-              "correct": false
+      "interactions": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.5,
+          "duration": {
+            "from": 385,
+            "to": 395
+          },
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "¿Cuál es el método adecuado para mostrar la interfaz gráfica de la calculadora?",
+              "answers": [
+                {
+                  "text": "setVisible(true) en el método iniciar",
+                  "correct": true
+                },
+                {
+                  "text": "setVisible(true) en el constructor",
+                  "correct": false
+                },
+                {
+                  "text": "setVisible(false) en el método iniciar",
+                  "correct": false
+                }
+              ],
+              "UI": {
+                "checkAnswerButton": "Comprobar",
+                "submitAnswerButton": "Enviar",
+                "showSolutionButton": "Mostrar solución",
+                "tryAgainButton": "Intentar de nuevo",
+                "tipsLabel": "Mostrar pista",
+                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
+                "tipAvailable": "Pista disponible",
+                "feedbackAvailable": "Retroalimentación disponible",
+                "readFeedback": "Leer retroalimentación",
+                "wrongAnswer": "Respuesta incorrecta",
+                "correctAnswer": "Respuesta correcta",
+                "shouldCheck": "Debería haber sido marcada",
+                "shouldNotCheck": "No debería haber sido marcada",
+                "noInput": "Por favor responde antes de ver la solución",
+                "a11yCheck": "Revisa tus respuestas. Las respuestas se marcarán como correcta, incorrecta o sin contestar.",
+                "a11yShowSolution": "Mostrar la solución. La tarea se calificará con su solución correcta.",
+                "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo."
+              },
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 99,
+                  "feedback": "Intenta de nuevo"
+                },
+                {
+                  "from": 100,
+                  "to": 100,
+                  "feedback": "Excelente trabajo :)"
+                }
+              ]
             }
-          ]
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 22.5,
+          "duration": {
+            "from": 751,
+            "to": 761
+          },
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "¿Cómo permite el diseño del controlador diferenciar entre acciones de diferentes botones?",
+              "answers": [
+                {
+                  "text": "Comparando el getSource del evento con el botón estático",
+                  "correct": true
+                },
+                {
+                  "text": "Utilizando un escáner para eventos",
+                  "correct": false
+                },
+                {
+                  "text": "Asignando listeners diferentes en el constructor de cada botón",
+                  "correct": false
+                }
+              ],
+              "UI": {
+                "checkAnswerButton": "Comprobar",
+                "submitAnswerButton": "Enviar",
+                "showSolutionButton": "Mostrar solución",
+                "tryAgainButton": "Intentar de nuevo",
+                "tipsLabel": "Mostrar pista",
+                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
+                "tipAvailable": "Pista disponible",
+                "feedbackAvailable": "Retroalimentación disponible",
+                "readFeedback": "Leer retroalimentación",
+                "wrongAnswer": "Respuesta incorrecta",
+                "correctAnswer": "Respuesta correcta",
+                "shouldCheck": "Debería haber sido marcada",
+                "shouldNotCheck": "No debería haber sido marcada",
+                "noInput": "Por favor responde antes de ver la solución",
+                "a11yCheck": "Revisa tus respuestas. Las respuestas se marcarán como correcta, incorrecta o sin contestar.",
+                "a11yShowSolution": "Mostrar la solución. La tarea se calificará con su solución correcta.",
+                "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo."
+              },
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 99,
+                  "feedback": "Intenta de nuevo"
+                },
+                {
+                  "from": 100,
+                  "to": 100,
+                  "feedback": "Excelente trabajo :)"
+                }
+              ]
+            }
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "adaptivity": {
+            "correct": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "wrong": {
+              "allowOptOut": false,
+              "message": ""
+            },
+            "requireCompletion": false
+          },
+          "label": ""
         }
-      },
-      "pause": true,
-      "displayType": "poster",
-      "buttonOnMobile": false,
-      "adaptivity": {
-        "correct": {
-          "allowOptOut": false,
-          "message": ""
-        },
-        "wrong": {
-          "allowOptOut": false,
-          "message": ""
-        },
-        "requireCompletion": false
-      },
-      "label": ""
+      ]
     },
-    {
-      "x": 0,
-      "y": 0,
-      "width": 40,
-      "height": 22.5,
-      "duration": {
-        "from": 751,
-        "to": 761
-      },
-      "libraryTitle": "Multiple Choice",
-      "action": {
-        "library": "H5P.MultiChoice 1.16",
-        "params": {
-          "question": "¿Cómo permite el diseño del controlador diferenciar entre acciones de diferentes botones?",
-          "answers": [
-            {
-              "text": "Comparando el getSource del evento con el botón estático",
-              "correct": true
-            },
-            {
-              "text": "Utilizando un escáner para eventos",
-              "correct": false
-            },
-            {
-              "text": "Asignando listeners diferentes en el constructor de cada botón",
-              "correct": false
-            }
-          ]
-        }
-      },
-      "pause": true,
-      "displayType": "poster",
-      "buttonOnMobile": false,
-      "adaptivity": {
-        "correct": {
-          "allowOptOut": false,
-          "message": ""
-        },
-        "wrong": {
-          "allowOptOut": false,
-          "message": ""
-        },
-        "requireCompletion": false
-      },
-      "label": ""
-    }
-  ]    },
     "summary": {
       "task": {
         "library": "H5P.Summary 1.10",
         "params": {
-          "intro": "Elige la oraci\u00f3n correcta.",
+          "intro": "Elige la oración correcta.",
           "summaries": [
             {
               "subContentId": "ab309304-5a29-4bcf-806c-741ba8a1cf77",
@@ -140,7 +231,7 @@
           "scoreLabel": "Respuestas incorrectas:",
           "resultLabel": "Tu resultado",
           "labelCorrect": "Correcta.",
-          "labelIncorrect": "\u00a1Incorrecto! Por favor int\u00e9ntalo otra vez.",
+          "labelIncorrect": "¡Incorrecto! Por favor inténtalo otra vez.",
           "alternativeIncorrectLabel": "Incorrecto",
           "labelCorrectAnswers": "Respuestas correctas.",
           "tipButtonLabel": "Mostrar pista",
@@ -151,7 +242,7 @@
         "metadata": {
           "contentType": "Summary",
           "license": "U",
-          "title": "Sin t\u00edtulo Summary"
+          "title": "Sin título Summary"
         }
       },
       "displayAt": 3
@@ -166,37 +257,37 @@
     "deactivateSound": false
   },
   "l10n": {
-    "interaction": "Interacci\u00f3n",
+    "interaction": "Interacción",
     "play": "Reproducir",
     "pause": "Pausa",
     "mute": "Silenciar, sonido activo en este momento",
     "unmute": "Activar sonido, actualmente silenciado",
-    "quality": "Calidad del V\u00eddeo",
+    "quality": "Calidad del Vídeo",
     "captions": "Leyendas",
     "close": "Cerrar",
     "fullscreen": "Pantalla Completa",
     "exitFullscreen": "Salir de Pantalla Completa",
-    "summary": "Abrir di\u00e1logo de resumen",
+    "summary": "Abrir diálogo de resumen",
     "bookmarks": "Marcadores",
-    "endscreen": "Pantalla de Env\u00edo",
+    "endscreen": "Pantalla de Envío",
     "defaultAdaptivitySeekLabel": "Continuar",
-    "continueWithVideo": "Continuar con el v\u00eddeo",
-    "more": "M\u00e1s opciones de reproducci\u00f3n",
-    "playbackRate": "Velocidad de reproducci\u00f3n",
+    "continueWithVideo": "Continuar con el vídeo",
+    "more": "Más opciones de reproducción",
+    "playbackRate": "Velocidad de reproducción",
     "rewind10": "Retroceder 10 segundos",
-    "navDisabled": "La navegaci\u00f3n est\u00e1 deshabilitada",
-    "navForwardDisabled": "La navegaci\u00f3n hacia adelante est\u00e1 deshabilitada",
-    "sndDisabled": "El sonido est\u00e1 deshabilitado",
+    "navDisabled": "La navegación está deshabilitada",
+    "navForwardDisabled": "La navegación hacia adelante está deshabilitada",
+    "sndDisabled": "El sonido está deshabilitado",
     "requiresCompletionWarning": "Debes responder correctamente a todas las preguntas antes de continuar.",
-    "back": "Atr\u00e1s",
+    "back": "Atrás",
     "hours": "Horas",
     "minutes": "Minutos",
     "seconds": "Segundos",
     "currentTime": "Tiempo actual:",
     "totalTime": "Tiempo total:",
-    "singleInteractionAnnouncement": "Interacci\u00f3n aparecida:",
-    "multipleInteractionsAnnouncement": "Han aparecido m\u00faltiples interacciones.",
-    "videoPausedAnnouncement": "V\u00eddeo en pausa",
+    "singleInteractionAnnouncement": "Interacción aparecida:",
+    "multipleInteractionsAnnouncement": "Han aparecido múltiples interacciones.",
+    "videoPausedAnnouncement": "Vídeo en pausa",
     "content": "Contenido",
     "answered": "@answered contestadas",
     "endcardTitle": "@answered pregunta(s) contestada(s)",
@@ -205,12 +296,12 @@
     "endcardInformationNoAnswers": "No has respondido ninguna pregunta.",
     "endcardInformationMustHaveAnswer": "Debes responder al menos una pregunta antes de poder enviar tus respuestas.",
     "endcardSubmitButton": "Enviar Respuestas",
-    "endcardSubmitMessage": "\u00a1Se han enviado tus respuestas!",
+    "endcardSubmitMessage": "¡Se han enviado tus respuestas!",
     "endcardTableRowAnswered": "Preguntas respondidas",
-    "endcardTableRowScore": "Puntuaci\u00f3n",
+    "endcardTableRowScore": "Puntuación",
     "endcardAnsweredScore": "respondidas",
-    "endCardTableRowSummaryWithScore": "Has obtenido @score de un total de @total puntos para la @question que apareci\u00f3 despu\u00e9s de @minutes minutos y @seconds segundos.",
-    "endCardTableRowSummaryWithoutScore": "Has contestado contestado la @question que apareci\u00f3 despu\u00e9s de @minutes minutos y @seconds segundos.",
+    "endCardTableRowSummaryWithScore": "Has obtenido @score de un total de @total puntos para la @question que apareció después de @minutes minutos y @seconds segundos.",
+    "endCardTableRowSummaryWithoutScore": "Has contestado contestado la @question que apareció después de @minutes minutos y @seconds segundos.",
     "videoProgressBar": "Progreso del video"
   }
 }

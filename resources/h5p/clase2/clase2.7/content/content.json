@@ -1,30 +1,30 @@
 {
-   "interactiveVideo":{
-      "video":{
-         "startScreenOptions":{
-            "title":"Ramas de un repositorio",
-            "hideStartTitle":false
-         },
-         "textTracks":{
-            "videoTrack":[
-               {
-                  "label":"Subt\u00edtulos",
-                  "kind":"subtitles",
-                  "srcLang":"en"
-               }
-            ]
-         },
-         "files":[
-            {
-               "path":"https:\/\/youtu.be\/1OFX79fBSoU?si=2QztWAbj579pU5f0",
-               "mime":"video\/YouTube",
-               "copyright":{
-                  "license":"U"
-               }
-            }
-         ]
+  "interactiveVideo": {
+    "video": {
+      "startScreenOptions": {
+        "title": "Entender las ramas",
+        "hideStartTitle": false
       },
-     "assets": {
+      "textTracks": {
+        "videoTrack": [
+          {
+            "label": "Subtítulos",
+            "kind": "subtitles",
+            "srcLang": "en"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "https://youtu.be/1OFX79fBSoU?si=2QztWAbj579pU5f0",
+          "mime": "video/YouTube",
+          "copyright": {
+            "license": "U"
+          }
+        }
+      ]
+    },
+    "assets": {
       "interactions": [
         {
           "x": 0,
@@ -32,30 +32,95 @@
           "width": 40,
           "height": 22.5,
           "duration": {
-            "from": 299,  
-            "to": 309
+            "from": 345,
+            "to": 355
           },
           "libraryTitle": "Multiple Choice",
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "¿Qué comando se utiliza para agregar archivos al área de staging en Git?",
+              "question": "Según el video, ¿qué es una rama en Git?",
               "answers": [
                 {
-                  "text": "git add",
-                  "correct": true
+                  "text": "Una línea de tiempo con el historial de commits del proyecto.",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  }
                 },
                 {
-                  "text": "git commit",
-                  "correct": false
+                  "text": "Una copia del repositorio en otro computador.",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  }
                 },
                 {
-                  "text": "git push",
-                  "correct": false
+                  "text": "Un archivo donde se anotan los cambios pendientes.",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  }
                 },
                 {
-                  "text": "git pull",
-                  "correct": false
+                  "text": "Una carpeta con las versiones antiguas del código.",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "UI": {
+                "checkAnswerButton": "Comprobar",
+                "submitAnswerButton": "Enviar",
+                "showSolutionButton": "Mostrar solución",
+                "tryAgainButton": "Intentar de nuevo",
+                "tipsLabel": "Mostrar pista",
+                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
+                "tipAvailable": "Pista disponible",
+                "feedbackAvailable": "Retroalimentación disponible",
+                "readFeedback": "Leer retroalimentación",
+                "wrongAnswer": "Respuesta incorrecta",
+                "correctAnswer": "Respuesta correcta",
+                "shouldCheck": "Debería haber sido marcada",
+                "shouldNotCheck": "No debería haber sido marcada",
+                "noInput": "Por favor responde antes de ver la solución",
+                "a11yCheck": "Revisa tus respuestas. Las respuestas se marcarán como correcta, incorrecta o sin contestar.",
+                "a11yShowSolution": "Mostrar la solución. La tarea se calificará con su solución correcta.",
+                "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo."
+              },
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 99,
+                  "feedback": "Intenta de nuevo"
+                },
+                {
+                  "from": 100,
+                  "to": 100,
+                  "feedback": "Excelente trabajo :)"
                 }
               ]
             }
@@ -82,30 +147,95 @@
           "width": 40,
           "height": 22.5,
           "duration": {
-            "from": 588,  
+            "from": 588,
             "to": 598
           },
           "libraryTitle": "Multiple Choice",
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "¿Cuál es el propósito de utilizar el comando 'git commit'?",
+              "question": "¿Cuándo puede aparecer un conflicto al unir una rama con main?",
               "answers": [
                 {
-                  "text": "Para empujar cambios al repositorio remoto.",
-                  "correct": false
+                  "text": "Cuando dos personas cambiaron la misma parte de un archivo de forma distinta.",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  }
                 },
                 {
-                  "text": "Para agregar archivos al área de staging.",
-                  "correct": false
+                  "text": "Cuando la rama tiene más de un commit.",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  }
                 },
                 {
-                  "text": "Para agrupar cambios con un mensaje descriptivo antes de subirlos.",
-                  "correct": true
+                  "text": "Cuando la rama se creó a partir de main.",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  }
                 },
                 {
-                  "text": "Para actualizar el repositorio local con cambios desde el remoto.",
-                  "correct": false
+                  "text": "Cuando cada persona trabajó en archivos diferentes.",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "UI": {
+                "checkAnswerButton": "Comprobar",
+                "submitAnswerButton": "Enviar",
+                "showSolutionButton": "Mostrar solución",
+                "tryAgainButton": "Intentar de nuevo",
+                "tipsLabel": "Mostrar pista",
+                "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
+                "tipAvailable": "Pista disponible",
+                "feedbackAvailable": "Retroalimentación disponible",
+                "readFeedback": "Leer retroalimentación",
+                "wrongAnswer": "Respuesta incorrecta",
+                "correctAnswer": "Respuesta correcta",
+                "shouldCheck": "Debería haber sido marcada",
+                "shouldNotCheck": "No debería haber sido marcada",
+                "noInput": "Por favor responde antes de ver la solución",
+                "a11yCheck": "Revisa tus respuestas. Las respuestas se marcarán como correcta, incorrecta o sin contestar.",
+                "a11yShowSolution": "Mostrar la solución. La tarea se calificará con su solución correcta.",
+                "a11yRetry": "Vuelve a intentar la tarea. Borra todas tus respuestas y empieza de nuevo."
+              },
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 99,
+                  "feedback": "Intenta de nuevo"
+                },
+                {
+                  "from": 100,
+                  "to": 100,
+                  "feedback": "Excelente trabajo :)"
                 }
               ]
             }
@@ -128,98 +258,98 @@
         }
       ]
     },
-    "summary":{
-         "task":{
-            "library":"H5P.Summary 1.10",
-            "params":{
-               "intro":"Elige la oraci\u00f3n correcta.",
-               "summaries":[
-                  {
-                     "subContentId":"ab309304-5a29-4bcf-806c-741ba8a1cf77",
-                     "tip":""
-                  }
-               ],
-               "overallFeedback":[
-                  {
-                     "from":0,
-                     "to":100
-                  }
-               ],
-               "solvedLabel":"Progreso:",
-               "scoreLabel":"Respuestas incorrectas:",
-               "resultLabel":"Tu resultado",
-               "labelCorrect":"Correcta.",
-               "labelIncorrect":"\u00a1Incorrecto! Por favor int\u00e9ntalo otra vez.",
-               "alternativeIncorrectLabel":"Incorrecto",
-               "labelCorrectAnswers":"Respuestas correctas.",
-               "tipButtonLabel":"Mostrar pista",
-               "scoreBarLabel":"Has conseguido :num de un total de :total puntos",
-               "progressText":"Progreso :num de :total"
-            },
-            "subContentId":"87db0b51-e369-41e9-84d0-6827b90d3e0b",
-            "metadata":{
-               "contentType":"Summary",
-               "license":"U",
-               "title":"Sin t\u00edtulo Summary"
+    "summary": {
+      "task": {
+        "library": "H5P.Summary 1.10",
+        "params": {
+          "intro": "Elige la oración correcta.",
+          "summaries": [
+            {
+              "subContentId": "ab309304-5a29-4bcf-806c-741ba8a1cf77",
+              "tip": ""
             }
-         },
-         "displayAt":3
-      }
-   },
-   "override":{
-      "autoplay":false,
-      "loop":false,
-      "showBookmarksmenuOnLoad":false,
-      "showRewind10":false,
-      "preventSkippingMode":"none",
-      "deactivateSound":false
-   },
-   "l10n":{
-      "interaction":"Interacci\u00f3n",
-      "play":"Reproducir",
-      "pause":"Pausa",
-      "mute":"Silenciar, sonido activo en este momento",
-      "unmute":"Activar sonido, actualmente silenciado",
-      "quality":"Calidad del V\u00eddeo",
-      "captions":"Leyendas",
-      "close":"Cerrar",
-      "fullscreen":"Pantalla Completa",
-      "exitFullscreen":"Salir de Pantalla Completa",
-      "summary":"Abrir di\u00e1logo de resumen",
-      "bookmarks":"Marcadores",
-      "endscreen":"Pantalla de Env\u00edo",
-      "defaultAdaptivitySeekLabel":"Continuar",
-      "continueWithVideo":"Continuar con el v\u00eddeo",
-      "more":"M\u00e1s opciones de reproducci\u00f3n",
-      "playbackRate":"Velocidad de reproducci\u00f3n",
-      "rewind10":"Retroceder 10 segundos",
-      "navDisabled":"La navegaci\u00f3n est\u00e1 deshabilitada",
-      "navForwardDisabled":"La navegaci\u00f3n hacia adelante est\u00e1 deshabilitada",
-      "sndDisabled":"El sonido est\u00e1 deshabilitado",
-      "requiresCompletionWarning":"Debes responder correctamente a todas las preguntas antes de continuar.",
-      "back":"Atr\u00e1s",
-      "hours":"Horas",
-      "minutes":"Minutos",
-      "seconds":"Segundos",
-      "currentTime":"Tiempo actual:",
-      "totalTime":"Tiempo total:",
-      "singleInteractionAnnouncement":"Interacci\u00f3n aparecida:",
-      "multipleInteractionsAnnouncement":"Han aparecido m\u00faltiples interacciones.",
-      "videoPausedAnnouncement":"V\u00eddeo en pausa",
-      "content":"Contenido",
-      "answered":"@answered contestadas",
-      "endcardTitle":"@answered pregunta(s) contestada(s)",
-      "endcardInformation":"Has contestado @answered preguntas, haz clic en la parte inferior para enviar tus respuestas.",
-      "endcardInformationOnSubmitButtonDisabled":"Has contestado @answered preguntas.",
-      "endcardInformationNoAnswers":"No has respondido ninguna pregunta.",
-      "endcardInformationMustHaveAnswer":"Debes responder al menos una pregunta antes de poder enviar tus respuestas.",
-      "endcardSubmitButton":"Enviar Respuestas",
-      "endcardSubmitMessage":"\u00a1Se han enviado tus respuestas!",
-      "endcardTableRowAnswered":"Preguntas respondidas",
-      "endcardTableRowScore":"Puntuaci\u00f3n",
-      "endcardAnsweredScore":"respondidas",
-      "endCardTableRowSummaryWithScore":"Has obtenido @score de un total de @total puntos para la @question que apareci\u00f3 despu\u00e9s de @minutes minutos y @seconds segundos.",
-      "endCardTableRowSummaryWithoutScore":"Has contestado contestado la @question que apareci\u00f3 despu\u00e9s de @minutes minutos y @seconds segundos.",
-      "videoProgressBar":"Progreso del video"
-   }
+          ],
+          "overallFeedback": [
+            {
+              "from": 0,
+              "to": 100
+            }
+          ],
+          "solvedLabel": "Progreso:",
+          "scoreLabel": "Respuestas incorrectas:",
+          "resultLabel": "Tu resultado",
+          "labelCorrect": "Correcta.",
+          "labelIncorrect": "¡Incorrecto! Por favor inténtalo otra vez.",
+          "alternativeIncorrectLabel": "Incorrecto",
+          "labelCorrectAnswers": "Respuestas correctas.",
+          "tipButtonLabel": "Mostrar pista",
+          "scoreBarLabel": "Has conseguido :num de un total de :total puntos",
+          "progressText": "Progreso :num de :total"
+        },
+        "subContentId": "87db0b51-e369-41e9-84d0-6827b90d3e0b",
+        "metadata": {
+          "contentType": "Summary",
+          "license": "U",
+          "title": "Sin título Summary"
+        }
+      },
+      "displayAt": 3
+    }
+  },
+  "override": {
+    "autoplay": false,
+    "loop": false,
+    "showBookmarksmenuOnLoad": false,
+    "showRewind10": false,
+    "preventSkippingMode": "none",
+    "deactivateSound": false
+  },
+  "l10n": {
+    "interaction": "Interacción",
+    "play": "Reproducir",
+    "pause": "Pausa",
+    "mute": "Silenciar, sonido activo en este momento",
+    "unmute": "Activar sonido, actualmente silenciado",
+    "quality": "Calidad del Vídeo",
+    "captions": "Leyendas",
+    "close": "Cerrar",
+    "fullscreen": "Pantalla Completa",
+    "exitFullscreen": "Salir de Pantalla Completa",
+    "summary": "Abrir diálogo de resumen",
+    "bookmarks": "Marcadores",
+    "endscreen": "Pantalla de Envío",
+    "defaultAdaptivitySeekLabel": "Continuar",
+    "continueWithVideo": "Continuar con el vídeo",
+    "more": "Más opciones de reproducción",
+    "playbackRate": "Velocidad de reproducción",
+    "rewind10": "Retroceder 10 segundos",
+    "navDisabled": "La navegación está deshabilitada",
+    "navForwardDisabled": "La navegación hacia adelante está deshabilitada",
+    "sndDisabled": "El sonido está deshabilitado",
+    "requiresCompletionWarning": "Debes responder correctamente a todas las preguntas antes de continuar.",
+    "back": "Atrás",
+    "hours": "Horas",
+    "minutes": "Minutos",
+    "seconds": "Segundos",
+    "currentTime": "Tiempo actual:",
+    "totalTime": "Tiempo total:",
+    "singleInteractionAnnouncement": "Interacción aparecida:",
+    "multipleInteractionsAnnouncement": "Han aparecido múltiples interacciones.",
+    "videoPausedAnnouncement": "Vídeo en pausa",
+    "content": "Contenido",
+    "answered": "@answered contestadas",
+    "endcardTitle": "@answered pregunta(s) contestada(s)",
+    "endcardInformation": "Has contestado @answered preguntas, haz clic en la parte inferior para enviar tus respuestas.",
+    "endcardInformationOnSubmitButtonDisabled": "Has contestado @answered preguntas.",
+    "endcardInformationNoAnswers": "No has respondido ninguna pregunta.",
+    "endcardInformationMustHaveAnswer": "Debes responder al menos una pregunta antes de poder enviar tus respuestas.",
+    "endcardSubmitButton": "Enviar Respuestas",
+    "endcardSubmitMessage": "¡Se han enviado tus respuestas!",
+    "endcardTableRowAnswered": "Preguntas respondidas",
+    "endcardTableRowScore": "Puntuación",
+    "endcardAnsweredScore": "respondidas",
+    "endCardTableRowSummaryWithScore": "Has obtenido @score de un total de @total puntos para la @question que apareció después de @minutes minutos y @seconds segundos.",
+    "endCardTableRowSummaryWithoutScore": "Has contestado contestado la @question que apareció después de @minutes minutos y @seconds segundos.",
+    "videoProgressBar": "Progreso del video"
+  }
 }
